@@ -29,6 +29,3 @@ using bare-metal CMSIS C programming on the STM32F401 Black Pill.
 ## Expected Results
 - A system initialization message appears in PuTTY.
 - An event message is displayed when the KEY button is pressed.
-
-## Demonstration Video
-YouTube Link: [Insert demonstration video link here]
